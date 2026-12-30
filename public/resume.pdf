@@ -1,0 +1,165 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2549 >>
+stream
+0.04 0.04 0.05 rg
+54 688 504 0.8 re f
+54 624 504 0.4 re f
+54 546 504 0.4 re f
+54 374 504 0.4 re f
+BT
+/F2 22 Tf
+54 742 Td
+(AASHISH SONI) Tj
+ET
+BT
+/F1 10.5 Tf
+54 722 Td
+(Full-Stack Web & App Developer  |  CSE Student  |  AI Automations) Tj
+ET
+BT
+/F1 9.5 Tf
+54 706 Td
+(Delhi, India  |  aashishsonimain@gmail.com  |  github.com/ashishsoni145) Tj
+ET
+BT
+/F2 11 Tf
+54 672 Td
+(SUMMARY) Tj
+ET
+BT
+/F1 9.5 Tf
+54 654 Td
+(Placeholder resume generated for your portfolio. Replace public/resume.pdf with your final PDF anytime.) Tj
+ET
+BT
+/F1 9.5 Tf
+54 640 Td
+(Computer Science student building fast web experiences, cross-platform apps, and practical AI automations.) Tj
+ET
+BT
+/F2 11 Tf
+54 608 Td
+(CORE STACK) Tj
+ET
+BT
+/F1 9.5 Tf
+54 590 Td
+(Languages & Web: TypeScript, JavaScript, Python, HTML, CSS, SQL) Tj
+ET
+BT
+/F1 9.5 Tf
+54 576 Td
+(Frameworks: React, Next.js, Vite, Tailwind CSS, Framer Motion, Node.js, Express) Tj
+ET
+BT
+/F1 9.5 Tf
+54 562 Td
+(Data & Cloud: Firebase Firestore, Google Cloud Run, REST APIs, Git & GitHub) Tj
+ET
+BT
+/F2 11 Tf
+54 530 Td
+(SELECTED PROJECTS \(EDITABLE PLACEHOLDERS\)) Tj
+ET
+BT
+/F2 10 Tf
+54 512 Td
+(Aether Flow  -  AI Workflow Orchestrator) Tj
+ET
+BT
+/F1 9.2 Tf
+54 498 Td
+(Designed a visual automation studio that chains LLM extraction, validation, and webhook dispatch.) Tj
+ET
+BT
+/F2 10 Tf
+54 476 Td
+(PulseGrid  -  Edge API Telemetry Workspace) Tj
+ET
+BT
+/F1 9.2 Tf
+54 462 Td
+(Built a high-density dark telemetry dashboard tracking P50/P95/P99 latency and throughput in real time.) Tj
+ET
+BT
+/F2 10 Tf
+54 440 Td
+(Kinetik OS  -  Keyboard-First Knowledge Workspace) Tj
+ET
+BT
+/F1 9.2 Tf
+54 426 Td
+(Crafted a fast command-palette driven workspace with instant fuzzy search and linked document graphs.) Tj
+ET
+BT
+/F2 10 Tf
+54 404 Td
+(Strata Mobile  -  Offline-First Focus & Habit Companion) Tj
+ET
+BT
+/F1 9.2 Tf
+54 390 Td
+(Engineered a calm monochrome mobile companion with streak tracking, deep focus timers, and daily logs.) Tj
+ET
+BT
+/F2 11 Tf
+54 358 Td
+(EXPERIENCE & EDUCATION \(PLACEHOLDERS\)) Tj
+ET
+BT
+/F2 10 Tf
+54 340 Td
+(B.Tech in Computer Science & Engineering  \(2023 - 2027\)) Tj
+ET
+BT
+/F1 9.2 Tf
+54 326 Td
+(University Placeholder, Delhi, India  |  Focus: Systems, Web Engineering & Applied AI) Tj
+ET
+BT
+/F2 10 Tf
+54 304 Td
+(Independent Full-Stack & AI Developer  \(2024 - Present\)) Tj
+ET
+BT
+/F1 9.2 Tf
+54 290 Td
+(Shipping responsive web apps, mobile prototypes, and automated developer workflows end to end.) Tj
+ET
+BT
+/F1 8.5 Tf
+54 60 Td
+(Tip: Replace /public/resume.pdf in the repository with your up-to-date resume file.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002852 00000 n 
+0000002922 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2997
+%%EOF

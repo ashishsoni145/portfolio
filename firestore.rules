@@ -1,0 +1,31 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// Collection contact_messages (ID: auto-generated) ->
+//   name: string (required, 2..100 chars)
+//   email: string (required, valid email format, <= 160 chars)
+//   subject: string (optional, <= 140 chars)
+//   message: string (required, 10..3000 chars)
+//   source: string (required, <= 64 chars)
+//   telegramStatus: string (required, enum: sent | not_configured | failed)
+//   createdAt: string (required, ISO 8601 timestamp, <= 40 chars)
+//   serverTimestamp: timestamp (required, server-generated)
+//
+// Access Matrix:
+// Collection contact_messages ->
+//   get, list: none (server-only via Firebase Admin SDK; contains sender PII)
+//   create, update, delete: none (server-only via POST /api/contact using Firebase Admin SDK)
+// All other paths ->
+//   read, write: none (default deny)
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /contact_messages/{messageId} {
+      allow read, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

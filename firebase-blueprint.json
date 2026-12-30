@@ -1,0 +1,57 @@
+{
+  "entities": {
+    "ContactMessage": {
+      "title": "Contact Message",
+      "description": "Inbound inquiry submitted through the portfolio contact form, written exclusively by the backend API server.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Sender full name",
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "description": "Sender reply email address",
+          "maxLength": 160
+        },
+        "subject": {
+          "type": "string",
+          "description": "Optional subject line for the inquiry",
+          "maxLength": 140
+        },
+        "message": {
+          "type": "string",
+          "description": "Message body content",
+          "maxLength": 3000
+        },
+        "source": {
+          "type": "string",
+          "description": "Submission origin identifier",
+          "maxLength": 64
+        },
+        "telegramStatus": {
+          "type": "string",
+          "description": "Notification delivery status",
+          "pattern": "^(sent|not_configured|failed)$"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO 8601 server creation timestamp",
+          "maxLength": 40
+        },
+        "serverTimestamp": {
+          "type": "string",
+          "description": "Firestore server-generated timestamp (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["name", "email", "message", "source", "telegramStatus", "createdAt", "serverTimestamp"]
+    }
+  },
+  "firestore": {
+    "/contact_messages/{messageId}": {
+      "schema": "ContactMessage",
+      "description": "Server-managed portfolio contact inquiries; all direct browser reads and writes are denied."
+    }
+  }
+}
