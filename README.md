@@ -51,5 +51,7 @@ See `.env.example` for reference.
 
 ## Vercel Hosting
 
+Live at **https://aashishworks.vercel.app/**.
+
 `vercel.json` serves the built Vite frontend from `dist/`, handles SPA route fallbacks, and proxies `/api/*` requests directly to the Cloud Run backend (`https://ashish-portfolio-316551485339.asia-east1.run.app`) so Firestore persistence and Telegram notifications continue working with zero extra environment variables on Vercel.
 
